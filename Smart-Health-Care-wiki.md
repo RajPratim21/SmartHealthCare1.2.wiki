@@ -3,7 +3,7 @@ A mobile based Smart health Care system with Smart Analytics
 
 SmartHealthCare focusses on complete heath analysis
 the app is divided into three section ECG_tool , Caloriemeter and Food_Tracker .
-![](https://cloud.githubusercontent.com/assets/15442871/18964156/45361746-8695-11e6-955c-f069b211be02.png)
+ ![](https://cloud.githubusercontent.com/assets/15442871/18964238/aa2664d0-8695-11e6-90e2-2571b0198f55.png)
 ##ECG Section
 the ECG system first takes a survey of patient regarding the patient
 like takes alcohol or if some one in family has cardiatic disease etc
