@@ -14,7 +14,7 @@ here (though actual plot is not shown it works :p you can trust me!
 Finally the Caloriemeter collects the Callories burned  and shows a live plotting same as ECG plot (told you 
 plotting works :100: )
 ![](https://cloud.githubusercontent.com/assets/15442871/18964156/45361746-8695-11e6-955c-f069b211be02.png)
-
+##Future vision
 vision of the project includes also implementing a push up message seystem which will collects the 
 This class has not yet been completed as I was still in a dillema about it's effect on UX
   it was ntroduced with a vision to give user a pop message daily at night two check some check boxes regarding
@@ -27,3 +27,4 @@ the server uses bios.py to find sing bios.py find the R-R interval
  and if differnce between subsequent R-R intereval is more than a threshold it then gives a message to user's doctor and registered
  relatives that person has cances of having arythmia.
 I view of adding Machine learning based analysis too presently we use a fuzzy MAtrix for risk prediction that's integrated in the app but not implemented .
+we also have a vision of launching the ECG  check as soon as person falls  
