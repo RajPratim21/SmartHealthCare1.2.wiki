@@ -7,15 +7,13 @@ ECG collects first survey regarding patent
 
 and then launches the ble connection activity which selects the ecg sensor device to be conneced
 
-https://cloud.githubusercontent.com/assets/15442871/18964237/a9fbfc36-8695-11e6-9c40-10f421d79093.png
-
+![](https://cloud.githubusercontent.com/assets/15442871/18964237/a9fbfc36-8695-11e6-9c40-10f421d79093.png)
 finally a live plot of ecg is shown
 here (though actual plot is not shown it works :p you can trust me!
 ![](https://cloud.githubusercontent.com/assets/15442871/18964239/aa2847f0-8695-11e6-8565-7ca0041637d6.png)
 Finally the Caloriemeter collects the Callories burned  and shows a live plotting same as ECG plot (told you 
 plotting works :100: )
-https://cloud.githubusercontent.com/assets/15442871/18964156/45361746-8695-11e6-955c-f069b211be02.png
-
+![](https://cloud.githubusercontent.com/assets/15442871/18964156/45361746-8695-11e6-955c-f069b211be02.png)
 
 vision of the project includes also implementing a push up message seystem which will collects the 
 This class has not yet been completed as I was still in a dillema about it's effect on UX
